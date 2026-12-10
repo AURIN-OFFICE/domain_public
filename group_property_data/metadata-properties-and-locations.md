@@ -76,7 +76,7 @@ The Domain API identifies locations using its own suburb name + postcode model. 
 
 | File | Census year | Mappings provided |
 |---|---|---|
-| `Correspondance: Suburb to GCCSA, SA2, SA3, SA4 (2021).xlsx` | 2016 | Suburb + postcode → SA2, SA3, SA4, GCCSA | 
+| `Correspondance: Suburb to GCCSA, SA2, SA3, SA4 (2021).xlsx` | 2021 | Suburb + postcode → SA2, SA3, SA4, GCCSA | 
 | `Correspondance: Suburb to GCCSA (2021).xlsx` | 2021 | Suburb + postcode → GCCSA only |
 | `Correspondance: Domain's Regions and Areas.xlsx` | n/a | Domain area/region → state hierarchy |
 
