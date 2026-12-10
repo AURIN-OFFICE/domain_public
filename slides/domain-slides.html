@@ -476,6 +476,7 @@
         <div class="box-head" style="background:var(--accent)"><h3>&#128161; Good to know</h3></div>
         <div class="box-body" style="background:#fffbf0">
           <ul class="metrics spread">
+            <li><span class="dot" style="background:var(--accent)"></span><span><strong>Not only Domain.</strong> Suburb statistics draw on both domain.com.au and state Valuer-General records, so they also count private, off-market and elsewhere-advertised sales.</span></li>
             <li><span class="dot" style="background:var(--accent)"></span><span><strong>Houses and units are separate queries.</strong> "House" includes townhouses, duplexes, terraces and semis; "unit" includes apartments, flats, studios and villas. Vacant land is in neither.</span></li>
             <li><span class="dot" style="background:var(--accent)"></span><span><strong>Up to 45 periods</strong>, back to February 2015, refreshed monthly on the 25th.</span></li>
             <li><span class="dot" style="background:var(--accent)"></span><span><strong>Quiet suburbs have gaps:</strong> Domain withholds figures for low-volume quarters.</span></li>
@@ -622,15 +623,15 @@
       <div class="period">
         <div class="period-bar">
           <div class="period-seg on"><span>DTA signed</span></div>
-          <div class="period-seg on"><span>6 months of access</span></div>
-          <div class="period-end"><span>Ends</span></div>
+          <div class="period-seg on"><span>Access to the API</span></div>
+          <div class="period-end"><span>April 2027</span></div>
         </div>
-        <p class="period-rule"><strong>6 months from signing the DTA</strong>, or <strong>April 2027</strong>, whichever comes first.</p>
+        <p class="period-rule">API access ends in <strong>April 2027</strong>. You can keep the data you collect for <strong>12 months from signing the DTA</strong>; after that it must be deleted.</p>
       </div>
       <div class="card" style="background:#fffbf0; border-color:#f0d580;">
         <div class="icon">&#9203;</div>
         <h3>April 2027 is a hard cutoff</h3>
-        <p>That is when the agreement between AURIN and Domain ends. Anyone signing from November 2026 onwards gets <strong>less than six months</strong>, and the closer to April you sign, the shorter your window.</p>
+        <p>That is when the agreement between AURIN and Domain ends. The closer to April you sign, the shorter your window to collect.</p>
       </div>
       <div class="card">
         <div class="icon">&#127919;</div>
@@ -649,7 +650,7 @@
   <p class="lead">Every call to the API costs one credit, whatever comes back. The allowance is generous for a focused project, but it is easy to spend on mistakes.</p>
 
   <div class="stats-row big">
-    <div class="stat"><div class="val">5,000</div><div class="lbl">credits per researcher, per month</div></div>
+    <div class="stat"><div class="val">5,000*</div><div class="lbl">credits per researcher, per month<br>*may change with remaining credits and demand on the service</div></div>
     <div class="stat"><div class="val">1</div><div class="lbl">credit per call, even if it returns nothing</div></div>
     <div class="stat"><div class="val">1st</div><div class="lbl">of each month, the balance resets</div></div>
     <div class="stat"><div class="val">+</div><div class="lbl">need more? Ask AURIN, approved case by case</div></div>
@@ -719,7 +720,7 @@
             <li><span class="pill no">No</span><span><strong>Suburb statistics before February 2015</strong><span class="note">Outside the rolling window</span></span></li>
             <li><span class="pill no">No</span><span><strong>Bulk download of all records for a state</strong><span class="note">Query by query, and at most 1,000 records per query: larger result sets are cut off without warning</span></span></li>
             <li><span class="pill no">No</span><span><strong>Original asking price after a property sells</strong><span class="note">Overwritten on sale</span></span></li>
-            <li><span class="pill no">No</span><span><strong>A complete record of all sales</strong><span class="note">Only properties advertised on Domain.com.au: a market view, not an administrative record</span></span></li>
+            <li><span class="pill no">No</span><span><strong>A complete record of all sales</strong><span class="note">Sold listings cover only properties advertised on Domain.com.au: a market view, not an administrative record</span></span></li>
             <li><span class="pill no">No</span><span><strong>Vacancy rates</strong><span class="note">Active listings measure availability, not vacancy</span></span></li>
             <li><span class="pill no">No</span><span><strong>Achieved rents for every rental</strong><span class="note">Leased rent is recorded on about half of historical rental records; live listings show asking rent only</span></span></li>
           </ul>
