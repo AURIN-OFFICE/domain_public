@@ -61,7 +61,7 @@ a phone order at a restaurant rather than walking in.
 request. This notebook uses the residential listings search endpoint.
 
 **Credit:** One unit of API usage. Every request costs 1 credit,
-regardless of how many records it returns. Your AURIN account has 1,000
+regardless of how many records it returns. Your AURIN account has 5,000
 credits per month.
 
 **Record:** One row of data. In this notebook, one property listing.
@@ -649,7 +649,7 @@ The table below shows how many API credits were consumed in each section
 of this notebook. Each row corresponds to a checkpoint label you saw
 printed during the run.
 
-Credits reset to 1,000 on the first of each calendar month. You can
+Credits reset to 5,000 on the first of each calendar month. You can
 check your remaining balance on the AURIN dashboard. There is no
 programmatic way to check the balance, dashboard checks are a required
 part of the workflow before any large extraction.

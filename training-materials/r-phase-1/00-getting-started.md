@@ -89,17 +89,17 @@ Before you start the setup steps in the next guide, make sure you have:
 
 ## The Cost Model
 
-Every query you send to the Domain API costs **one credit** from your monthly allowance. Each AURIN researcher account has **1,000 credits per month**, which resets automatically on the first of each calendar month.
+Every query you send to the Domain API costs **one credit** from your monthly allowance. Each AURIN researcher account has **5,000 credits per month** (this may change with remaining credits and demand on the service), which resets automatically on the first of each calendar month.
 
 ```mermaid
 xychart-beta horizontal
-    title "Monthly credit allowance: 1,000 credits"
+    title "Monthly credit allowance: 5,000 credits"
     x-axis ["One suburb-stats query", "10-suburb stats loop", "Paginated inner-city listings"]
-    y-axis "Credits used" 1 --> 1000
+    y-axis "Credits used" 1 --> 5000
     bar [1, 10, 900]
 ```
 
-> 💡 Unlike a dataset you download once and analyse freely, every API call here has a price. Treat your 1,000 credits like a monthly budget. The most common mistake is running exploratory, open-ended queries to "see what's there" before designing the study, this can exhaust credits quickly with nothing useful to show for it. **Design your research question first, then query.**
+> 💡 Unlike a dataset you download once and analyse freely, every API call here has a price. Treat your 5,000 credits like a monthly budget. The most common mistake is running exploratory, open-ended queries to "see what's there" before designing the study, this can exhaust credits quickly with nothing useful to show for it. **Design your research question first, then query.**
 
 The [Credit Calculator guide](./03-credit-calculator.md) covers how to estimate your total call count before running anything. In particular, read the [Individual Listings Queries](./03-credit-calculator.md#individual-listings-queries-cost-depends-on-how-much-data-exists) section before running any listings query — this is where most researchers inadvertently exhaust their monthly credits.
 

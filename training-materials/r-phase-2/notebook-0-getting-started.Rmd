@@ -320,10 +320,11 @@ if (length(entries) == 0) {
 ## About Credits
 
 Every request you send to the API costs **1 credit**. Your AURIN account
-gets **1,000 credits per month**. They reset automatically on the 1st of
+gets **5,000 credits per month** (this may change with remaining credits
+and demand on the service). They reset automatically on the 1st of
 each calendar month, you do not need to do anything.
 
-1,000 sounds like a lot, but it goes quickly if you query without
+5,000 sounds like a lot, but it goes quickly if you query without
 planning first. For example, pulling one year of sold listings across a
 single busy suburb like South Yarra can take 20 to 30 credits on its
 own.

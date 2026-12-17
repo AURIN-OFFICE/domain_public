@@ -171,7 +171,7 @@ A status of `200` means success. A body length greater than zero confirms data c
 
 ## Step 5: Check Your Credit Balance Before Every Large Run
 
-Your account has **1,000 API calls per month**. These refill automatically on the 1st of each calendar month, you do not need to do anything to reset them.
+Your account has **5,000 API calls per month**. These refill automatically on the 1st of each calendar month, you do not need to do anything to reset them.
 
 There is no way to check your remaining balance programmatically. The only place to see it is inside the AURIN Data Provider:
 

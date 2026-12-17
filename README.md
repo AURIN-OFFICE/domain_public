@@ -48,7 +48,8 @@ Two things are important to understand up front:
 
 - **Your credentials are your AURIN username and password** (your institutional email and AURIN
   password), used as an HTTP Basic login. There is no separate "API key" to generate.
-- **Every query costs 1 credit.** Each account gets **1,000 credits per month**, which reset
+- **Every query costs 1 credit.** Each account gets **5,000 credits per month** (this may change with
+  remaining credits and demand on the service), which reset
   automatically on the 1st of each month. Treat this like a monthly budget: design your question first,
   then query. The Credit Calculator guide
   ([Python](training-materials/python-phase-1/03-credit-calculator.md) /
