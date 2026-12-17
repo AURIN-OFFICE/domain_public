@@ -55,7 +55,7 @@ flowchart LR
     subgraph DOM["Domain API"]
         direction TB
         D1["Access model: live query\nDomain's production systems"]
-        D2["Cost: 1 credit per call\n1,000 credits per month"]
+        D2["Cost: 1 credit per call\n5,000 credits per month"]
         D3["Geography: suburb + postcode only\nexternal mapping needed for ASGS"]
         D4["Stats history: Feb 2015 to present\n45-quarter rolling cap"]
         D5["Listings history: dense from 2018\nsparse back to 2002"]
@@ -136,7 +136,7 @@ Alternatively, you can run a correspondence mapping between suburbs/postcodes an
 
 ## The Budget Reality
 
-Under the current AURIN contract, each researcher account has **1,000 API calls per month**. This resets on the first of each calendar month.
+Under the current AURIN contract, each researcher account has **5,000 API calls per month**. This resets on the first of each calendar month.
 
 To put that in context, pulling one year of sold listings across Greater Melbourne can cost as low as approximately 900 calls, nearly the entire monthly allowance for a single extraction. A study that requires multiple extractions, segmented by property type or bedroom count, can exhaust a monthly budget quickly if not planned carefully.
 

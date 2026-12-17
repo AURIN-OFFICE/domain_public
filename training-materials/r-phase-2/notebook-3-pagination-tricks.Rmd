@@ -118,8 +118,8 @@ ones are fetched.
 | Failure at suburb 35, restart **without** checkpoint | Double the above                        | \~105+ (suburbs 1 to 35 fetched twice) |
 | Failure at suburb 35, restart **with** checkpoint    | \~original cost + suburbs 36 to 50 only | 0                                      |
 
-The monthly credit limit is 1,000. A single failed un-checkpointed run
-can waste more than 10% of your monthly budget before you collect any
+The monthly credit limit is 5,000. A single failed un-checkpointed run
+can waste hundreds of credits before you collect any
 usable data.
 
 ------------------------------------------------------------------------
